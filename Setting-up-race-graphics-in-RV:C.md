@@ -64,5 +64,8 @@ There are three other versions of this node:
    
  </RimValiCore.RVR.RenderableDef>
 
-
+We can also determine a few other things for this:
+```xml
+   <!--You can add a part from your race's body here. If it's removed, the texture won't show.-->
+   <bodyPart>yourBodyPartdefName or body part label</bodyPart>
 
